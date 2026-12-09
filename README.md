@@ -1,5 +1,8 @@
 # scx_cognis
 
+> [!NOTE]
+> Please go with [scx_flow](https://github.com/sched-ext/scx/tree/main/scheds/experimental/scx_flow), as that's newer and is actively maintained.
+
 `scx_cognis` is a BPF-first `sched_ext` scheduler aimed at desktops, workstations, and general-purpose servers.
 
 Cognis keeps the normal scheduling path in BPF. Rust remains in the process for loading the scheduler, exporting stats, handling restart/reporting, driving the optional TUI, and servicing an opt-in compatibility fallback when work intentionally crosses into userspace.
